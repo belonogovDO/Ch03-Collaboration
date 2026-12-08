@@ -15,5 +15,8 @@ public class GitDemo {
        GitDemo demo = new GitDemo("Hello, Git!");
         // Display the initial description
         demo.displayDescription();
+
+        demo.description = "Version control with GIT is fun and easy!";
+        demo.displayDescription();
     }
 }
