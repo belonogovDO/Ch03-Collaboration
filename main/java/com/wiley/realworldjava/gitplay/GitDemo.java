@@ -13,7 +13,6 @@ public class GitDemo {
 
     public static void main(String[] args) {
        GitDemo demo = new GitDemo("Hello, Git!");
-
         // Display the initial description
         demo.displayDescription();
     }
